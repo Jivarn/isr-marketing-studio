@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { ArrowDownRight, ArrowUpRight, BarChart3, CalendarDays, Check, ChevronDown, CircleHelp, Clock3, FileText, LayoutDashboard, Menu, MoreHorizontal, PenLine, Plus, Search, Settings2, ShieldCheck, Sparkles, Upload, X } from "lucide-react";
+import { ArrowUpRight, BarChart3, CalendarDays, Check, ChevronDown, CircleHelp, Clock3, FileText, LayoutDashboard, Menu, MoreHorizontal, PenLine, Plus, Search, Settings2, ShieldCheck, Sparkles, X } from "lucide-react";
 
 type Post = { id: number; title: string; copy: string; channel: string; status: "Draft" | "In review" | "Scheduled"; date: string; tag: string };
 const initialPosts: Post[] = [
